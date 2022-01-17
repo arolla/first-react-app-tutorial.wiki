@@ -8,14 +8,13 @@
 
 
 ## Problèmes Rencontrés
+
+* la version 5 de webpack ne marche pas avec la version 4 de webpack-server car il y a un bug 
+
 * partie "Créer un composant racine basique", erreurs TS avec React.FC 
 * " Informer le composant d'affichage", au "7." en tant que classe : la fonction "onAddItem" est appelée avec un objet alors qu'elle devrait juste prendre une string
 
-	this.props.onAddItem({item: this.state.item});
-
-		devrait être
-
-	this.props.onAddItem(this.state.item);
+	this.props.onAddItem({item: this.state.item}); devrait être	this.props.onAddItem(this.state.item);
 
 * "Gestion des évènements" dans le "b." : à l'explication sur comment rendre le bind implicite, il manque le paramètre à envoyer dans le JSX
 	
