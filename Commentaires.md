@@ -4,25 +4,37 @@
 ## Remarques
 * si on utilise typescript, on peut  créer le tsconfig.json 
 *  "Gestion des évènements"  : les fonctions addItem et setItemValue ne doivent pas prendre un "Event" mais "FormEvent" et "ChangeEvent" respectivement selon TS
-* "Gestion des évènements" dans le "b." : à l'explication sur comment rendre le bind implicite, il manque le paramètre à envoyer dans le JSX
-	
-	onSubmit={() => this.addItem()} devrait être onSubmit={(event) => this.addItem(event)}
+
 
 
 ## Problèmes Rencontrés
 * partie "Créer un composant racine basique", erreurs TS avec React.FC 
+* " Informer le composant d'affichage", au "7." en tant que classe : la fonction "onAddItem" est appelée avec un objet alors qu'elle devrait juste prendre une string
 
+	this.props.onAddItem({item: this.state.item});
 
+		devrait être
+
+	this.props.onAddItem(this.state.item);
+
+* "Gestion des évènements" dans le "b." : à l'explication sur comment rendre le bind implicite, il manque le paramètre à envoyer dans le JSX
+	
+	onSubmit={() => this.addItem()} devrait être onSubmit={(event) => this.addItem(event)}
 ## Demandes de précisions
 * expliquer ce que sont les presets dans Babel
 * expliquer à quoi sert le sourceMapFilename 
 * expliquer devtool
 * différencier devDependencies et Dependencies
+* expliquer les props
 
 
 ## Questions
 
 * config webpack à quoi sert la ligne à propos des .txt ?
+*  "Gestion de l'état du composant" : dans l'implémentation de "setItemValue", le if sur l'event est-il nécessaire ? Dans quel cas cette fonction peut-elle être appelée avec un event null ?
+* "Informer le composant d'affichage": comme la props "items" n'est pas optionnelle, je ne comprends pas pourquoi on doit faire `props = { items: [] }` dans le constructor car de toute façon, App.tsx me demande de donner une valeur à passer à "ListDisplayComponent". De plus, cela ré-écrit les props envoyés, c'est comme re-définir un paramètre dans une fonction  dès le début, cela n'a pas de sens, ou alors je comprends mal ?
+
+
 
 ## Suggestions
 
