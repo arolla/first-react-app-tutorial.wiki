@@ -18,9 +18,17 @@
 
 * "Gestion des évènements" dans le "b." : à l'explication sur comment rendre le bind implicite, il manque le paramètre à envoyer dans le JSX
 	
-	onSubmit={() => this.addItem()} devrait être onSubmit={(event) => this.addItem(event)}
+	`onSubmit={() => this.addItem()}` devrait être `onSubmit={(event) => this.addItem(event)}`
 ## Demandes de précisions
 * expliquer ce que sont les presets dans Babel
+
+Ce sont des réglages d'environnement pour bénéficier des dernières nouveautés de javascript (voir le preset [@babel/preset-env](https://babeljs.io/docs/en/babel-preset-env#:~:text=%40babel%2Fpreset%2Denv%20is,your%20target%20environment(s)))
+
+Il y a aussi un preset pour react[@babel/preset-react](https://babeljs.io/docs/en/babel-preset-react) et typescript [@babel/preset-typescript](https://babeljs.io/docs/en/babel-preset-typescript)
+
+
+Le preset
+
 * expliquer à quoi sert le sourceMapFilename 
 * expliquer devtool
 * différencier devDependencies et Dependencies
