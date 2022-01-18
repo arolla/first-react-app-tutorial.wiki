@@ -23,13 +23,12 @@
 * expliquer ce que sont les presets dans Babel
 
 Ce sont des réglages d'environnement pour bénéficier des dernières nouveautés de javascript (voir le preset [@babel/preset-env](https://babeljs.io/docs/en/babel-preset-env#:~:text=%40babel%2Fpreset%2Denv%20is,your%20target%20environment(s)))
-
 Il y a aussi un preset pour react[@babel/preset-react](https://babeljs.io/docs/en/babel-preset-react) et typescript [@babel/preset-typescript](https://babeljs.io/docs/en/babel-preset-typescript)
 
-
-Le preset
-
 * expliquer à quoi sert le sourceMapFilename 
+
+un [source map](https://developer.mozilla.org/fr/docs/Tools/Debugger/How_to/Use_a_source_map) est un mapping entre le code source et le code généré. Il va servir au débogage du code dans le navigateur lors de la phase de développement.
+
 * expliquer devtool
 * différencier devDependencies et Dependencies
 * expliquer les props
