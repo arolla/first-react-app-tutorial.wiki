@@ -30,7 +30,17 @@ Il y a aussi un preset pour react[@babel/preset-react](https://babeljs.io/docs/e
 un [source map](https://developer.mozilla.org/fr/docs/Tools/Debugger/How_to/Use_a_source_map) est un mapping entre le code source et le code généré. Il va servir au débogage du code dans le navigateur lors de la phase de développement.
 
 * expliquer devtool
+
+c'est un plugin chrome pour aider au deboggage notamment pour suivre l'état de ce qui est stocké dans le store redux.
+
 * différencier devDependencies et Dependencies
+
+Dans le package.json, les dependencies contiennent les packages de production et les devDependencies les packages pour la phase de développement.
+
+Pour installer un package pour la prod : `npm install <package-name> --save-prod` ou  `npm install <package-name>` (par défaut prod)
+
+Pour installer un package pour dev/test : `npm install <package-name> --save-dev` 
+
 * expliquer les props
 
 
