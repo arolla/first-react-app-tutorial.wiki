@@ -3,7 +3,7 @@
 
 ## Remarques
 * si on utilise typescript, on peut  créer le tsconfig.json 
-*  "Gestion des évènements"  : les fonctions addItem et setItemValue ne doivent pas prendre un "Event" mais "FormEvent" et "ChangeEvent" respectivement selon TS
+*  "Gestion des évènements"  : les fonctions addItem et setItemValue ne doivent pas prendre un "Event" mais "React.FormEvent" et "React.ChangeEvent"
 
 
 
