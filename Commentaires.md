@@ -43,7 +43,7 @@ Pour installer un package pour dev/test : `npm install <package-name> --save-dev
 
 * **expliquer les props**
 
-C'est le nom donné aux paramètres d'entrée d'un composant (qu'il reçoit de l'extérieur comme par exemple de son parent)
+C'est le nom donné aux paramètres d'entrée d'un composant (qu'il reçoit de l'extérieur comme par exemple de son parent).
 
 
 ## Questions
