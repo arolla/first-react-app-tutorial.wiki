@@ -20,20 +20,20 @@
 	
 	`onSubmit={() => this.addItem()}` devrait être `onSubmit={(event) => this.addItem(event)}`
 ## Demandes de précisions
-* expliquer ce que sont les presets dans Babel
+*** expliquer ce que sont les presets dans Babel**
 
 Ce sont des réglages d'environnement pour bénéficier des dernières nouveautés de javascript (voir le preset [@babel/preset-env](https://babeljs.io/docs/en/babel-preset-env#:~:text=%40babel%2Fpreset%2Denv%20is,your%20target%20environment(s)))
 Il y a aussi un preset pour react[@babel/preset-react](https://babeljs.io/docs/en/babel-preset-react) et typescript [@babel/preset-typescript](https://babeljs.io/docs/en/babel-preset-typescript)
 
-* expliquer à quoi sert le sourceMapFilename 
+* **expliquer à quoi sert le sourceMapFilename **
 
 un [source map](https://developer.mozilla.org/fr/docs/Tools/Debugger/How_to/Use_a_source_map) est un mapping entre le code source et le code généré. Il va servir au débogage du code dans le navigateur lors de la phase de développement.
 
-* expliquer devtool
+*** expliquer devtool**
 
 c'est un plugin chrome pour aider au deboggage notamment pour suivre l'état de ce qui est stocké dans le store redux.
 
-* différencier devDependencies et Dependencies
+* **différencier devDependencies et Dependencies**
 
 Dans le package.json, les dependencies contiennent les packages de production et les devDependencies les packages pour la phase de développement.
 
@@ -41,7 +41,7 @@ Pour installer un package pour la prod : `npm install <package-name> --save-prod
 
 Pour installer un package pour dev/test : `npm install <package-name> --save-dev` 
 
-* expliquer les props
+* **expliquer les props**
 
 
 ## Questions
